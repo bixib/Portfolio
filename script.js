@@ -1130,7 +1130,6 @@ randomizeButton.addEventListener("click", () => {
 
 });
 
-
 /* =========================================
    MOBILE NOTICE
 ========================================== */
@@ -1141,16 +1140,11 @@ const mobileNoticeClose = document.querySelector(
     ".mobile-notice-close"
 );
 
-const isMobileDevice = window.matchMedia(
-    "(max-width: 767px) and (pointer: coarse)"
-).matches;
-
-if (
-    isMobileDevice &&
-    !sessionStorage.getItem("mobileNoticeDismissed")
-) {
+if (window.innerWidth <= 767) {
 
     mobileNotice.hidden = false;
+
+    document.body.style.overflow = "hidden";
 
 }
 
@@ -1158,9 +1152,6 @@ mobileNoticeClose.addEventListener("click", () => {
 
     mobileNotice.hidden = true;
 
-    sessionStorage.setItem(
-        "mobileNoticeDismissed",
-        "true"
-    );
+    document.body.style.overflow = "";
 
 });
