@@ -1,3 +1,4 @@
+
 /* =========================================
    RAW
 ========================================== */
@@ -8,7 +9,7 @@ projects["raw"] = [
 
     {
         type: "image",
-        src: "RAW/raw5.jpg",
+        src: "raw/raw5.jpg",
 
         align: "center",
         layout: "stack",
@@ -20,7 +21,7 @@ projects["raw"] = [
 
     {
         type: "image",
-        src: "RAW/raw1.jpg",
+        src: "raw/raw1.jpg",
 
         x: 5,
         y: 90,
@@ -32,7 +33,7 @@ projects["raw"] = [
 
     {
         type: "video",
-        src: "RAW/raw(1).mp4",
+        src: "raw/raw(1).mp4",
 
         align: "center",
         y: 90,
@@ -49,7 +50,7 @@ projects["raw"] = [
 
     {
         type: "image",
-        src: "RAW/raw4copy.jpg",
+        src: "raw/raw4copy.jpg",
 
         x: 75,
         y: 90,
@@ -61,7 +62,7 @@ projects["raw"] = [
 
     {
         type: "image",
-        src: "RAW/raw.png",
+        src: "raw/raw.png",
 
         belowImages: true,
         project: "raw",
@@ -141,7 +142,7 @@ projects["raw"] = [
 function updateRawLayout() {
 
     const mainImage = document.querySelector(
-        '.project-item:has(img[src="RAW/raw5.jpg"])'
+        '.project-item:has(img[src="raw/raw5.jpg"])'
     );
 
     if (!mainImage) return;
@@ -195,7 +196,7 @@ const rawProjectObserver = new MutationObserver(() => {
     rawLayoutObserver.disconnect();
 
     const mainImage = document.querySelector(
-        '.project-item:has(img[src="RAW/raw5.jpg"])'
+        '.project-item:has(img[src="raw/raw5.jpg"])'
     );
 
     if (mainImage) {

@@ -1,3 +1,5 @@
+
+
 /* =========================================
    FRÅN PUNKT A TILL PUNKT B
 ========================================== */
@@ -9,7 +11,7 @@ projects["punkt-a"] = [
 
     {
         type: "image",
-        src: "Punkt A/punktA.png",
+        src: "punkt A/punktA.png",
 
         x: 2,
         y: 48,
@@ -21,7 +23,7 @@ projects["punkt-a"] = [
 
     {
         type: "image",
-        src: "Punkt A/bokstaver.png",
+        src: "punkt A/bokstaver.png",
 
         align: "center",
 
@@ -35,7 +37,7 @@ projects["punkt-a"] = [
 
     {
         type: "image",
-        src: "Punkt A/slutsats.png",
+        src: "punkt A/slutsats.png",
 
         x: 78,
         y: 48,
@@ -105,10 +107,10 @@ projects["punkt-a"] = [
 
         images: [
 
-            "Punkt A/store.JPG",
-            "Punkt A/saturday.JPG",
-            "Punkt A/brush.JPG",
-            "Punkt A/dentist.JPG"
+            "punkt A/store.JPG",
+            "punkt A/saturday.JPG",
+            "punkt A/brush.JPG",
+            "punkt A/dentist.JPG"
 
         ]
     },
@@ -129,10 +131,10 @@ projects["punkt-a"] = [
 
         images: [
 
-            "Punkt A/kemtvatt.JPG",
-            "Punkt A/candy.JPG",
-            "Punkt A/livs.JPG",
-            "Punkt A/kebab.JPG"
+            "punkt A/kemtvatt.JPG",
+            "punkt A/candy.JPG",
+            "punkt A/livs.JPG",
+            "punkt A/kebab.JPG"
 
         ]
     },
@@ -175,10 +177,10 @@ projects["punkt-a"] = [
 
         images: [
 
-            "Punkt A/tegel.JPG",
-            "Punkt A/sani.JPG",
-            "Punkt A/aga.JPG",
-            "Punkt A/lvx.JPG"
+            "punkt A/tegel.JPG",
+            "punkt A/sani.JPG",
+            "punkt A/aga.JPG",
+            "punkt A/lvx.JPG"
 
         ]
     },
@@ -199,10 +201,10 @@ projects["punkt-a"] = [
 
         images: [
 
-            "Punkt A/gul.JPG",
-            "Punkt A/el.JPG",
-            "Punkt A/femti.JPG",
-            "Punkt A/fin.JPG"
+            "punkt A/gul.JPG",
+            "punkt A/el.JPG",
+            "punkt A/femti.JPG",
+            "punkt A/fin.JPG"
 
         ]
     },

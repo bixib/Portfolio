@@ -1,3 +1,4 @@
+
 /* =========================================
    EPA
 ========================================== */
@@ -16,10 +17,10 @@ projects["epa"] = [
 
         images: [
 
-            "EPA/epa1.jpeg",
-            "EPA/closeup.jpeg",
-            "EPA/tv.png",
-            "EPA/Klotet18.jpg"
+            "epa/epa1.jpeg",
+            "epa/closeup.jpeg",
+            "epa/tv.png",
+            "epa/Klotet18.jpg"
 
         ]
     },
@@ -29,7 +30,7 @@ projects["epa"] = [
 
     {
         type: "image",
-        src: "EPA/epaloggamindre.png",
+        src: "epa/epaloggamindre.png",
 
         layout: "stack",
         align: "center",
@@ -47,7 +48,7 @@ projects["epa"] = [
     {
         type: "text",
 
-        text: `blablalbashibihdiwdniwcwdcnewicehibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdc.`,
+        text: `blablalbashibihdiwdniwcwdcnewicehibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdc.`,
 
         layout: "stack",
         align: "center",
@@ -69,7 +70,7 @@ projects["epa"] = [
 
     {
         type: "image",
-        src: "EPA/specimenbixi_page-0001.jpg",
+        src: "epa/specimenbixi_page-0001.jpg",
 
         layout: "stack",
         align: "center",
