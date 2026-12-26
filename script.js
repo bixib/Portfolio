@@ -1129,3 +1129,38 @@ randomizeButton.addEventListener("click", () => {
     window.scrollTo(0, 0);
 
 });
+
+
+/* =========================================
+   MOBILE NOTICE
+========================================== */
+
+const mobileNotice = document.querySelector("#mobile-notice");
+
+const mobileNoticeClose = document.querySelector(
+    ".mobile-notice-close"
+);
+
+const isMobileDevice = window.matchMedia(
+    "(max-width: 767px) and (pointer: coarse)"
+).matches;
+
+if (
+    isMobileDevice &&
+    !sessionStorage.getItem("mobileNoticeDismissed")
+) {
+
+    mobileNotice.hidden = false;
+
+}
+
+mobileNoticeClose.addEventListener("click", () => {
+
+    mobileNotice.hidden = true;
+
+    sessionStorage.setItem(
+        "mobileNoticeDismissed",
+        "true"
+    );
+
+});
