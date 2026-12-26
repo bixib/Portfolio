@@ -28,11 +28,13 @@
 
 <body>
 
-    <div class="mobile-notice" id="mobile-notice" hidden>
+  <div class="mobile-notice">
 
-    <button class="mobile-notice-close"
-            type="button"
-            aria-label="Close notice">
+    <button
+        class="mobile-notice-close"
+        type="button"
+        aria-label="Close notice"
+        onclick="this.parentElement.remove()">
         ×
     </button>
 

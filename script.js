@@ -1130,28 +1130,3 @@ randomizeButton.addEventListener("click", () => {
 
 });
 
-/* =========================================
-   MOBILE NOTICE
-========================================== */
-
-const mobileNotice = document.querySelector("#mobile-notice");
-
-const mobileNoticeClose = document.querySelector(
-    ".mobile-notice-close"
-);
-
-if (window.innerWidth <= 767) {
-
-    mobileNotice.hidden = false;
-
-    document.body.style.overflow = "hidden";
-
-}
-
-mobileNoticeClose.addEventListener("click", () => {
-
-    mobileNotice.hidden = true;
-
-    document.body.style.overflow = "";
-
-});
