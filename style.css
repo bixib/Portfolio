@@ -486,11 +486,10 @@ body.gnome-party {
 /* CONTACT — LEFT SIDE */
 
 .contact-container .info-panel {
-
     left: 0;
-
     text-align: left;
-
+    width: max-content;
+    max-width: calc(100vw - 40px);
 }
 
 
@@ -1186,3 +1185,4 @@ nav.projects a.active:hover {
     }
 
 }
+
