@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =========================================
+         01. WEBSITE SETTINGS
+    ========================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bixi Brandelius — Work</title>
+
+<link rel="icon" type="image/png" href="photos/favicon.png">
+
+    <!-- GOOGLE FONTS / FRAUNCES -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <button class="randomize-button" type="button">
+    randomize
+</button>
+
+
+
+    <!-- =========================================
+         LOADING SCREEN
+    ========================================== -->
+
+    <div class="loading-screen" id="loading-screen">
+
+        <img
+            src="gif/gear_train.gif"
+            class="loading-gif"
+            alt=""
+        >
+
+        <div class="loading-text">
+
+            loading<span class="loading-dots" id="loading-dots">.</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         09. NAME
+    ========================================== -->
+
+  
+
+    <header>
+
+        <h1 class="name">Bixi Brandelius</h1>
+
+    </header>
+
+
+    <!-- =========================================
+         10. PROJECTS / NAVIGATION
+    ========================================== -->
+
+    <nav class="projects" aria-label="Projects">
+        <a href="#punkt-a" data-project="punkt-a">Från punkt A till punkt B</a>,
+        <a href="#crablink" data-project="crablink">Crablink</a>,
+        <a href="#skamvran" data-project="skamvran">Skamvrån</a>,
+        <a href="#walk" data-project="walk">walk</a>,
+        <a href="#oil-painting" data-project="oil-painting">oil painting</a>,
+        <a href="#byssan-lull" data-project="byssan-lull">Byssan Lull</a>,
+        <a href="#epa" data-project="epa">EPA</a>,
+        <a href="#psykopomp" data-project="psykopomp">Psykopomp</a>,
+        <a href="#julmarknad" data-project="julmarknad">Beckmans julmarknad 2026</a>,
+        <a href="#raw" data-project="raw">Raw</a>,
+        <a href="#visuals" data-project="visuals">visuals för möbelmässan afterparty</a>,
+        <a href="#spotted" data-project="spotted">spotted</a>,
+        <a href="#lifecycle" data-project="lifecycle">livscykel</a>,
+        <a href="#mixed-drawings" data-project="mixed-drawings">mixed drawings</a>,
+        <a href="#if-i-can-dream" data-project="if-i-can-dream">If I Can Dream</a>,
+        <a href="#dancing-gnome" data-project="dancing-gnome">dancing gnome</a>
+    </nav>
+
+
+    <!-- =========================================
+         11. PROJECT CONTENT
+    ========================================== -->
+
+    <main class="project-content">
+
+    </main>
+
+    <!-- IMAGE VIEWER -->
+
+<div class="image-viewer" id="image-viewer"
+     role="dialog" aria-modal="true"
+     aria-label="Image gallery" hidden>
+
+    <img id="viewer-image" src="" alt="">
+
+    <button class="viewer-prev"
+            aria-label="Previous image"></button>
+
+    <button class="viewer-next"
+            aria-label="Next image"></button>
+
+    <button class="viewer-close">close</button>
+
+</div>
+
+    <!-- ABOUT LINKS -->
+
+<!-- =========================================
+     ABOUT / CONTACT
+========================================== -->
+
+<footer class="about-links projects">
+
+
+    <!-- CONTACT — LEFT -->
+
+    <div class="info-container contact-container">
+
+        <div class="info-panel" id="contact-panel">
+
+            <div class="info-text">
+
+                <a href="mailto:bixi.brandelius@gmail.com">
+                    bixi.brandelius@gmail.com
+                </a>
+
+                <a href="tel:+46768351527">
+                    076 835 15 27
+                </a>
+
+                <a href="https://www.instagram.com/bixibrandelius/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    @bixibrandelius
+                </a>
+
+            </div>
+
+        </div>
+
+        <a href="#contact"
+           class="info-toggle"
+           aria-controls="contact-panel"
+           aria-expanded="false">contact</a>
+
+    </div>
+
+
+  <!-- ABOUT — RIGHT -->
+
+<!-- ABOUT — RIGHT -->
+
+<div class="info-container about-container">
+
+    <div class="info-panel" id="about-panel">
+
+        <div class="info-text about-columns">
+
+            <!-- COLUMN 01 — PRESENTATION -->
+
+            <div class="about-presentation">
+
+                Graphic designer in Stockholm.
+                Bla bla bla.
+
+            </div>
+
+
+            <!-- COLUMN 02 — EDUCATION -->
+
+            <div class="about-education">
+
+                <strong>Education</strong>
+
+                <p>
+                    BFA Visual Communication,<br>
+                    Beckmans College of Design<br>
+                    2025-2028
+                </p>
+
+                <p>
+                    Designskolan (Ölands folkhögskola)<br>
+                    2024-2025
+                </p>
+
+                <p>
+                    Nyckelviksskolan<br>
+                    2023-2024
+                </p>
+
+            </div>
+
+
+            <!-- COLUMN 03 — PORTRAIT -->
+
+            <div class="about-portrait">
+
+                <img src="photos/fejs.png"
+                     class="about-photo"
+                     alt="Bixi Brandelius">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <a href="#about"
+       class="info-toggle"
+       aria-controls="about-panel"
+       aria-expanded="false">about</a>
+
+</div>
+
+</footer>
+
+    <!-- =========================================
+     12. JAVASCRIPT
+========================================== -->
+
+<!-- MAIN ENGINE -->
+
+<script src="script.js"></script>
+
+
+<!-- INDIVIDUAL PROJECTS -->
+
+<script src="projects/crablink.js"></script>
+
+<script src="projects/punkt-a.js"></script>
+
+<script src="projects/dancing-gnome.js"></script>
+
+<script src="projects/walk.js"></script>
+
+<script src="projects/epa.js"></script>
+
+<script src="projects/lifecycle.js"></script>
+
+<script src="projects/spotted.js"></script>
+
+<script src="projects/byssan-lull.js"></script>
+
+<script src="projects/visuals.js"></script>
+
+<script src="projects/julmarknad.js"></script>
+
+<script src="projects/if-i-can-dream.js"></script>
+
+<script src="projects/raw.js"></script>
+
+<script src="projects/oil-painting.js"></script>
+
+<script src="projects/skamvran.js"></script>
+
+<script src="projects/mixed-drawings.js"></script>
+
+<script src="projects/psykopomp.js"></script>
+
+</body>
+
+</html>

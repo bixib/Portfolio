@@ -1,0 +1,1125 @@
+/* =========================================
+   02. COLORS AND TYPOGRAPHY
+========================================== */
+
+:root {
+
+    --background-color: #ffffff;
+    --text-color: #000000;
+
+    --font-family: "Fraunces", serif;
+    --font-size: clamp(36px, 3.2vw, 65px);
+    --font-weight: 700;
+
+    --font-softness: 30;
+    --font-wonk: 0;
+
+    --line-height: 0.98;
+    --letter-spacing: -1px;
+
+}
+
+
+/* =========================================
+   03. ENTIRE PAGE
+========================================== */
+
+body {
+
+    background-color: var(--background-color);
+    color: var(--text-color);
+
+    /* Font */
+
+    font-family: var(--font-family);
+    font-size: var(--font-size);
+    font-weight: var(--font-weight);
+
+    font-optical-sizing: auto;
+
+    font-variation-settings:
+        "SOFT" var(--font-softness),
+        "WONK" var(--font-wonk);
+
+    /* Text spacing */
+
+    line-height: var(--line-height);
+    letter-spacing: var(--letter-spacing);
+
+    /* Page positioning */
+
+    margin: 0;
+    padding: clamp(12px, 1.5vw, 40px);
+
+}
+
+
+/* =========================================
+   04. NAME / HEADER
+========================================== */
+
+.name {
+
+    font-size: inherit;
+    font-weight: inherit;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+
+/* =========================================
+   05. PROJECT MENU
+========================================== */
+
+.projects {
+
+    margin: 0;
+    padding: 0;
+
+}
+
+
+/* =========================================
+   06. INDIVIDUAL PROJECT LINKS
+========================================== */
+
+.projects a {
+
+    /* Text color */
+
+    color: var(--text-color);
+
+    /* Permanent black underline */
+
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 3px;
+
+    /* Keep project titles together */
+
+    display: inline;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================
+   07. HOVER AND ACTIVE PROJECTS
+========================================== */
+
+.projects a:hover,
+.projects a:focus-visible,
+.projects a.active {
+
+    background-color: #0000ff;
+    color: #ffffff;
+
+    text-decoration: none;
+
+}
+
+
+
+
+
+/* =========================================
+   07D. TEXT LAYER
+========================================== */
+
+header,
+.projects {
+
+    position: relative;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+}
+
+.projects a {
+
+    pointer-events: auto;
+
+}
+
+
+/* =========================================
+   07E. INTERACTIVE PROJECT COLLAGE
+========================================== */
+
+/* Layer containing all project images */
+
+.project-content {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    min-height: 100vh;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    overflow: visible;
+
+}
+
+
+/* Individual draggable objects */
+
+.project-item {
+
+    position: absolute;
+
+    margin: 0;
+    padding: 0;
+
+    pointer-events: auto;
+
+    user-select: none;
+    touch-action: none;
+
+    cursor: grab;
+
+}
+
+
+/* While dragging */
+
+.project-item.dragging {
+
+    cursor: grabbing;
+
+}
+
+
+/* Images and videos */
+
+.project-item img,
+.project-item video {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin: 0;
+
+    border: none;
+
+    border-radius: 0;
+
+    box-shadow: none;
+
+}
+
+.project-item img {
+
+    pointer-events: none;
+
+    -webkit-user-drag: none;
+
+}
+
+
+
+
+/* Video and image credits */
+
+.project-credits {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 13px;
+    font-weight: 400;
+
+    font-variation-settings: normal;
+
+    line-height: 1.5;
+    letter-spacing: 0;
+
+    color: #000000;
+
+    background-color: #ffffff;
+
+    padding: 4px 0;
+
+}
+
+
+/* =========================================
+   07F. LOADING SCREEN
+========================================== */
+
+.loading-screen {
+
+    /* Cover the entire screen */
+
+    opacity: 0;
+    visibility: hidden;
+
+    position: fixed;
+    inset: 0;
+
+    background-color: #ffffff;
+
+    /* Center everything */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    /* Place above the entire website */
+
+    z-index: 9999;
+
+    /* Smooth disappearance */
+
+    transition: opacity 0.4s ease,
+                visibility 0.4s ease;
+
+}
+
+
+/* Loading GIF */
+
+.loading-gif {
+
+    width: 800px;
+    max-width: 80vw;
+    height: auto;
+
+}
+
+
+/* Loading text */
+
+.loading-text {
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+
+    font-variation-settings: normal;
+
+    letter-spacing: 0;
+    line-height: 1.5;
+
+    color: #000000;
+
+    margin-top: 10px;
+
+}
+
+
+/* Prevent text from moving as dots change */
+
+.loading-dots {
+
+    display: inline-block;
+    width: 19px;
+
+}
+
+
+/* Show loading screen only when needed */
+
+.loading-screen.visible {
+
+    opacity: 1;
+    visibility: visible;
+
+}
+
+/* =========================================
+   07G. DANCING GNOME BACKGROUND
+========================================== */
+
+body.gnome-party {
+
+    animation: neon-party 1.5s linear infinite;
+
+}
+
+@keyframes neon-party {
+
+    0%   { background-color: #ff00ff; }
+
+    20%  { background-color: #00ffff; }
+
+    40%  { background-color: #39ff14; }
+
+    60%  { background-color: #ffff00; }
+
+    80%  { background-color: #ff6600; }
+
+    100% { background-color: #ff00ff; }
+
+}
+
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body.gnome-party {
+
+        animation: none;
+
+        background-color: #ff00ff;
+
+    }
+
+}
+
+/* =========================================
+   07H. ABOUT AND CONTACT
+========================================== */
+
+
+/* FIXED BOTTOM POSITION */
+
+.about-links {
+
+    position: fixed;
+
+    bottom: clamp(12px, 1.5vw, 40px);
+    left: clamp(12px, 1.5vw, 40px);
+    right: clamp(12px, 1.5vw, 40px);
+
+    display: flex;
+
+    flex-direction: row;
+
+    justify-content: space-between;
+    align-items: flex-end;
+
+    z-index: 3;
+
+    pointer-events: none;
+
+}
+
+
+/* INDIVIDUAL CONTAINERS */
+
+.info-container {
+
+    position: relative;
+
+    width: max-content;
+
+    pointer-events: auto;
+
+}
+
+
+/* ABOUT AND CONTACT TITLES */
+
+.info-toggle {
+
+    position: relative;
+
+    z-index: 2;
+
+    pointer-events: auto;
+
+}
+
+
+/* WHITE SLIDING BOX */
+
+.info-panel {
+
+    position: absolute;
+
+    bottom: 100%;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    background-color: transparent;
+
+    overflow: hidden;
+
+    clip-path: inset(100% 0 0 0);
+
+    transform: translateY(15px);
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transition:
+        clip-path 0.35s ease,
+        transform 0.35s ease,
+        visibility 0.35s;
+
+}
+
+
+/* OPEN SLIDING BOX */
+
+.info-container.open .info-panel {
+
+    clip-path: inset(0 0 0 0);
+
+    transform: translateY(0);
+
+    visibility: visible;
+
+    pointer-events: auto;
+
+}
+
+
+/* CONTACT — LEFT SIDE */
+
+.contact-container .info-panel {
+
+    left: 0;
+
+    text-align: left;
+
+}
+
+
+/* ABOUT — RIGHT SIDE */
+
+.about-container .info-panel {
+
+    right: 0;
+
+    text-align: right;
+
+}
+
+
+/* TEXT INSIDE THE BOXES */
+
+.info-text {
+
+    padding: 15px 4px;
+
+    font-family: var(--font-family);
+
+    font-size: 12px;
+
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    letter-spacing: 0;
+
+    color: #000000;
+
+    overflow-wrap: anywhere;
+
+}
+
+/* ABOUT — TEXT WRAPPING */
+
+.about-container .info-text {
+
+    overflow-wrap: break-word;
+    word-break: normal;
+    hyphens: none;
+
+    padding-left: 0;
+    padding-right: 2px;
+
+}
+
+
+/* CONTACT INFORMATION LINKS */
+
+.info-text a {
+
+    display: block;
+
+    font-size: inherit;
+
+    font-weight: inherit;
+
+    color: #000000;
+
+    text-decoration: none;
+
+    margin-bottom: 8px;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* REMOVE EXTRA SPACE AFTER LAST LINK */
+
+.info-text a:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* CONTACT LINK HOVER */
+
+.info-text a:hover,
+.info-text a:focus-visible {
+
+    color: #0000ff;
+
+    background-color: transparent;
+
+    text-decoration: none;
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .info-panel {
+
+        transition: none;
+
+    }
+
+}
+
+/* ABOUT PORTRAIT */
+
+.about-photo {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin: 0 auto 10px;
+
+    background: transparent;
+
+    border: none;
+
+}
+
+
+
+
+/* =========================================
+   07I. IMAGE VIEWER
+========================================== */
+
+.project-item {
+
+    cursor: default;
+    touch-action: auto;
+
+}
+
+.project-item img {
+
+    pointer-events: auto;
+    cursor: zoom-in;
+
+}
+
+
+/* FULLSCREEN VIEWER */
+
+.image-viewer {
+
+    position: fixed;
+    inset: 0;
+
+    background-color: #ffffff;
+
+    z-index: 9998;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.image-viewer[hidden] {
+
+    display: none;
+
+}
+
+
+/* ENLARGED IMAGE */
+
+.image-viewer img {
+
+    max-width: 90vw;
+    max-height: 85dvh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    user-select: none;
+    -webkit-user-drag: none;
+
+}
+
+
+/* PREVIOUS / NEXT CLICK AREAS */
+
+.viewer-prev,
+.viewer-next {
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    width: 50%;
+
+    background: transparent;
+    border: none;
+
+    padding: 0;
+
+    cursor: ew-resize;
+
+}
+
+.viewer-prev {
+
+    left: 0;
+
+}
+
+.viewer-next {
+
+    right: 0;
+
+}
+
+
+/* CLOSE BUTTON */
+
+.viewer-close {
+
+    position: absolute;
+
+    top: clamp(12px, 1.5vw, 40px);
+    right: clamp(12px, 1.5vw, 40px);
+
+    z-index: 2;
+
+    background: transparent;
+    border: none;
+
+    padding: 0;
+
+    font-family: var(--font-family);
+    font-size: 24px;
+    font-weight: var(--font-weight);
+
+    font-variation-settings:
+        "SOFT" var(--font-softness),
+        "WONK" var(--font-wonk);
+
+    letter-spacing: var(--letter-spacing);
+
+    color: #000000;
+
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+
+    cursor: pointer;
+
+}
+
+.viewer-close:hover,
+.viewer-close:focus-visible {
+
+    background-color: #0000ff;
+    color: #ffffff;
+    text-decoration: none;
+
+}
+
+
+/* DISABLE SCROLLING WHILE VIEWING */
+
+body.viewer-open {
+
+    overflow: hidden;
+
+}
+
+/* =========================================
+   07J. RESPONSIVE PROJECT LAYOUT
+========================================== */
+
+
+/* AUTOMATIC STACKED OBJECTS */
+
+.stacked-item {
+
+    box-sizing: border-box;
+
+    white-space: pre-line;
+
+    overflow-wrap: break-word;
+
+}
+
+
+/* JUSTIFIED GRID */
+
+.filmstrip {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: flex-start;
+
+    gap: 8px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    background-color: #000000;
+
+    padding: 8px;
+
+}
+
+
+.filmstrip-frame {
+
+    flex: 1 1 0;
+
+    min-width: 0;
+
+}
+
+
+.filmstrip-frame img {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    pointer-events: auto;
+
+    cursor: zoom-in;
+
+}
+
+
+/* SMALLER SCREENS */
+
+@media (max-width: 900px) {
+
+    .filmstrip-frame {
+
+        flex: 0 0 calc((100% - 8px) / 2);
+
+    }
+
+}
+
+
+/* MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .filmstrip-frame {
+
+        flex: 0 0 100%;
+
+    }
+
+}
+
+/* =========================================
+   08. MOBILE VERSION
+========================================== */
+
+@media (max-width: 600px) {
+
+    :root {
+
+        --letter-spacing: -0.5px;
+
+    }
+
+    .projects a {
+
+        text-decoration-thickness: 3px;
+
+    }
+
+  
+
+}
+
+/* =========================================
+   07K. ACTIVE PROJECT COLOR
+========================================== */
+
+nav.projects a.active,
+nav.projects a.active:hover,
+nav.projects a.active:focus-visible {
+
+    background-color: #FF10EF;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+}
+
+/* =========================================
+   NAME — CLICKABLE COLOR
+========================================== */
+
+.name {
+
+    pointer-events: auto;
+    cursor: pointer;
+
+}
+
+/* =========================================
+   RANDOMIZE BUTTON
+========================================== */
+
+.randomize-button {
+
+    position: absolute;
+
+    top: clamp(12px, 1.5vw, 40px);
+    right: clamp(12px, 1.5vw, 40px);
+
+    z-index: 4;
+
+    background: transparent;
+    border: none;
+
+    padding: 0;
+
+    font-family: var(--font-family);
+    font-size: 13px;
+    font-weight: 400;
+
+    color: #000000;
+
+    text-decoration: underline;
+    cursor: pointer;
+
+}
+
+.randomize-button:hover {
+
+    background-color: #0000ff;
+    color: #ffffff;
+
+    text-decoration: none;
+
+}
+
+
+/* =========================================
+   ABOUT & CONTACT — NEON YELLOW PANELS
+========================================== */
+
+.info-panel {
+
+    background-color: transparent;
+
+    max-height: calc(50dvh - 85px);
+
+    overflow: hidden;
+
+}
+
+
+/* FULL WIDTH YELLOW BACKGROUND */
+
+.info-container.open .info-panel {
+
+    overflow: visible;
+
+    clip-path: none;
+
+    background-color: transparent;
+
+}
+
+.info-container.open .info-panel::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -10px;
+    bottom: -100px;
+
+    width: 100vw;
+
+    background-color: #FFFF00;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+.about-container .info-panel::before {
+
+    right: calc(-1 * clamp(12px, 1.5vw, 40px));
+
+}
+
+.contact-container .info-panel::before {
+
+    left: calc(-1 * clamp(12px, 1.5vw, 40px));
+
+}
+
+
+/* SCROLLABLE CONTENT */
+
+.info-container.open .info-text {
+
+    box-sizing: border-box;
+
+    max-height: calc(50dvh - 85px);
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    background-color: #FFFF00;
+
+    overscroll-behavior: contain;
+
+    scrollbar-width: none;
+
+}
+
+.info-text::-webkit-scrollbar {
+
+    display: none;
+
+}
+
+
+
+/* =========================================
+   ABOUT — THREE COLUMNS
+========================================== */
+
+.about-container .info-panel {
+
+    width: min(550px, 65vw);
+
+}
+
+.about-columns {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr max-content;
+
+    gap: 25px;
+
+    align-items: start;
+
+}
+
+.about-presentation,
+.about-education {
+
+    min-width: 0;
+
+    text-align: left;
+
+}
+
+.about-portrait {
+
+    width: clamp(85px, 8vw, 150px);
+
+}
+
+.about-portrait .about-photo {
+
+    width: 100%;
+
+    margin: 0;
+
+}
+
+.about-education p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .about-container .info-panel {
+
+        width: 90vw;
+
+    }
+
+    .about-columns {
+
+        gap: 12px;
+
+    }
+
+    .about-portrait {
+
+        width: 65px;
+
+    }
+
+}
+
+.about-presentation,
+.about-education {
+
+    padding-top: 25px;
+
+}
+
+/* ACTIVE PROJECT — HOVER */
+
+nav.projects a.active:hover {
+
+    background-color: #FFFFFF;
+    color: #FF10EF;
+    text-decoration: underline;
+
+}
+
