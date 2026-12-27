@@ -17,10 +17,10 @@ projects["epa"] = [
 
         images: [
 
-            "epa/epa1.jpeg",
-            "epa/closeup.jpeg",
-            "epa/tv.png",
-            "epa/Klotet18.jpg"
+            "epa/epa1.webp",
+            "epa/closeup.webp",
+            "epa/tv.webp",
+            "epa/Klotet18.webp"
 
         ]
     },
@@ -30,7 +30,7 @@ projects["epa"] = [
 
     {
         type: "image",
-        src: "epa/epaloggamindre.png",
+        src: "epa/epaloggamindre.webp",
 
         layout: "stack",
         align: "center",
@@ -70,7 +70,7 @@ projects["epa"] = [
 
     {
         type: "image",
-        src: "epa/specimenbixi_page-0001.jpg",
+        src: "epa/specimenbixi_page-0001.webp",
 
         layout: "stack",
         align: "center",
