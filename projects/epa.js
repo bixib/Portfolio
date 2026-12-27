@@ -48,7 +48,7 @@ projects["epa"] = [
     {
         type: "text",
 
-        text: `blablalbashibihdiwdniwcwdcnewicehibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdcibihdiwdniwcwdc.`,
+        text: `EPA (Enhetsprisaktiebolaget) was a Swedish department store chain founded in 1930, known for its affordable everyday goods. The brand ceased to exist in 1978. During a five-week course at Beckmans College of Design, led by Simon Graf, we were given the task of creating a new visual identity for a Swedish brand that no longer exists. I chose EPA and developed a new visual identity, including a logotype, a custom typeface, merchandise and animations.`,
 
         layout: "stack",
         align: "center",
