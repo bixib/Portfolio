@@ -11,7 +11,7 @@ projects["punkt-a"] = [
 
     {
         type: "image",
-        src: "punkt A/punktA.png",
+        src: "punkt A/punktA.webp",
 
         x: 2,
         y: 48,
@@ -23,7 +23,7 @@ projects["punkt-a"] = [
 
     {
         type: "image",
-        src: "punkt A/bokstaver.png",
+        src: "punkt A/bokstaver.webp",
 
         align: "center",
 
@@ -37,7 +37,7 @@ projects["punkt-a"] = [
 
     {
         type: "image",
-        src: "punkt A/slutsats.png",
+        src: "punkt A/slutsats.webp",
 
         x: 78,
         y: 48,
@@ -107,10 +107,10 @@ projects["punkt-a"] = [
 
         images: [
 
-            "punkt A/store.JPG",
-            "punkt A/saturday.JPG",
-            "punkt A/brush.JPG",
-            "punkt A/dentist.JPG"
+            "punkt A/store.webp",
+            "punkt A/saturday.webp",
+            "punkt A/brush.webp",
+            "punkt A/dentist.webp"
 
         ]
     },
@@ -131,10 +131,10 @@ projects["punkt-a"] = [
 
         images: [
 
-            "punkt A/kemtvatt.JPG",
-            "punkt A/candy.JPG",
-            "punkt A/livs.JPG",
-            "punkt A/kebab.JPG"
+            "punkt A/kemtvatt.webp",
+            "punkt A/candy.webp",
+            "punkt A/livs.webp",
+            "punkt A/kebab.webp"
 
         ]
     },
@@ -177,10 +177,10 @@ projects["punkt-a"] = [
 
         images: [
 
-            "punkt A/tegel.JPG",
-            "punkt A/sani.JPG",
-            "punkt A/aga.JPG",
-            "punkt A/lvx.JPG"
+            "punkt A/tegel.webp",
+            "punkt A/sani.webp",
+            "punkt A/aga.webp",
+            "punkt A/lvx.webp"
 
         ]
     },
@@ -201,10 +201,10 @@ projects["punkt-a"] = [
 
         images: [
 
-            "punkt A/gul.JPG",
-            "punkt A/el.JPG",
-            "punkt A/femti.JPG",
-            "punkt A/fin.JPG"
+            "punkt A/gul.webp",
+            "punkt A/el.webp",
+            "punkt A/femti.webp",
+            "punkt A/fin.webp"
 
         ]
     },
