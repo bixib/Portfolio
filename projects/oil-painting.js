@@ -8,7 +8,7 @@ projects["oil-painting"] = [
 
     {
         type: "image",
-        src: "photos/tavlan.jpeg",
+        src: "photos/tavlan.webp",
 
         align: "center",
         layout: "stack",

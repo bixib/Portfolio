@@ -8,7 +8,7 @@ projects["skamvran"] = [
 
     {
         type: "image",
-        src: "photos/skam.JPG",
+        src: "photos/skam.webp",
 
         align: "center",
         y: 40,
@@ -73,7 +73,7 @@ projects["skamvran"].push(
 
     {
         type: "image",
-        src: "photos/penna.png",
+        src: "photos/penna.webp",
         x: 5,
         y: 40,
         width: 10
@@ -83,7 +83,7 @@ projects["skamvran"].push(
 
     {
         type: "image",
-        src: "photos/penna.png",
+        src: "photos/penna.webp",
         x: 5,
         y: 70,
         width: 10
@@ -93,7 +93,7 @@ projects["skamvran"].push(
 
     {
         type: "image",
-        src: "photos/penna.png",
+        src: "photos/penna.webp",
         x: 5,
         y: 100,
         width: 10
@@ -103,7 +103,7 @@ projects["skamvran"].push(
 
     {
         type: "image",
-        src: "photos/penna.png",
+        src: "photos/penna.webp",
         x: 85,
         y: 40,
         width: 10
@@ -113,7 +113,7 @@ projects["skamvran"].push(
 
     {
         type: "image",
-        src: "photos/penna.png",
+        src: "photos/penna.webp",
         x: 85,
         y: 70,
         width: 10
@@ -123,7 +123,7 @@ projects["skamvran"].push(
 
     {
         type: "image",
-        src: "photos/penna.png",
+        src: "photos/penna.webp",
         x: 85,
         y: 100,
         width: 10
@@ -142,7 +142,7 @@ skamvranStyle.textContent = `
 
     /* MIRROR RIGHT PENCILS */
 
-    .project-item[style*="left: 85%"] img[src="photos/penna.png"] {
+    .project-item[style*="left: 85%"] img[src="photos/penna.webp"] {
 
         transform: scaleX(-1);
 

@@ -6,7 +6,7 @@ projects["mixed-drawings"] = [
 
     {
         type: "image",
-        src: "photos/affischkjell.png",
+        src: "photos/affischkjell.webp",
         x: 6,
         y: 40,
         width: 24
@@ -14,7 +14,7 @@ projects["mixed-drawings"] = [
 
     {
         type: "image",
-        src: "photos/tradlampa.jpeg",
+        src: "photos/tradlampa.webp",
         x: 74,
         y: 40,
         width: 22
@@ -22,7 +22,7 @@ projects["mixed-drawings"] = [
 
     {
         type: "image",
-        src: "photos/IMG_1524.PNG",
+        src: "photos/IMG_1524.webp",
         x: 5,
         y: 40,
         width: 30
@@ -30,7 +30,7 @@ projects["mixed-drawings"] = [
 
     {
         type: "image",
-        src: "photos/IMG_1525.PNG",
+        src: "photos/IMG_1525.webp",
         x: 35,
         y: 40,
         width: 30
@@ -38,7 +38,7 @@ projects["mixed-drawings"] = [
 
     {
         type: "image",
-        src: "photos/IMG_1526.PNG",
+        src: "photos/IMG_1526.webp",
         x: 65,
         y: 40,
         width: 30
@@ -46,7 +46,7 @@ projects["mixed-drawings"] = [
 
     {
         type: "image",
-        src: "photos/bomba.jpg",
+        src: "photos/bomba.webp",
         x: 31,
         y: 40,
         width: 57
@@ -54,7 +54,7 @@ projects["mixed-drawings"] = [
 
     {
         type: "image",
-        src: "photos/brain.png",
+        src: "photos/brain.webp",
         x: 38,
         y: 40,
         width: 30

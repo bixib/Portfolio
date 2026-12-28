@@ -8,7 +8,7 @@ projects["psykopomp"] = [
 
     {
         type: "image",
-        src: "photos/vas2.jpeg",
+        src: "photos/vas2.webp",
         x: 8,
         y: 45,
         width: 28
@@ -16,7 +16,7 @@ projects["psykopomp"] = [
 
     {
         type: "image",
-        src: "photos/vas1.jpeg",
+        src: "photos/vas1.webp",
         x: 36,
         y: 45,
         width: 28
@@ -24,7 +24,7 @@ projects["psykopomp"] = [
 
     {
         type: "image",
-        src: "photos/vas3.jpeg",
+        src: "photos/vas3.webp",
         x: 64,
         y: 45,
         width: 28
@@ -252,9 +252,9 @@ const psykopompHoverStyle = document.createElement("style");
 
 psykopompHoverStyle.textContent = `
 
-    .project-item:has(img[src="photos/vas1.jpeg"]),
-    .project-item:has(img[src="photos/vas2.jpeg"]),
-    .project-item:has(img[src="photos/vas3.jpeg"]) {
+    .project-item:has(img[src="photos/vas1.webp"]),
+    .project-item:has(img[src="photos/vas2.webp"]),
+    .project-item:has(img[src="photos/vas3.webp"]) {
 
         z-index: 1 !important;
 
