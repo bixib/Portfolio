@@ -8,7 +8,7 @@ projects["dancing-gnome"] = [
 
     {
         type: "video",
-        src: "videos/gnome.mp4",
+        src: "videos/gnome-opt.mp4",
 
         x: 32,
         y: 39,
