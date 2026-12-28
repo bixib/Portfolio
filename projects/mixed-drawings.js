@@ -69,16 +69,16 @@ projects["mixed-drawings"] = [
 
 const mixedDrawingPositions = [
 
-    ["affischkjell.png", 6, 3, -5],
-    ["tradlampa.jpeg", 74, 5, 5],
+    ["affischkjell.webp", 6, 3, -5],
+    ["tradlampa.webp", 74, 5, 5],
 
-    ["IMG_1524.PNG", 5, 44, 0],
-    ["IMG_1525.PNG", 35, 44, 0],
-    ["IMG_1526.PNG", 65, 44, 0],
+    ["IMG_1524.webp", 5, 44, 0],
+    ["IMG_1525.webp", 35, 44, 0],
+    ["IMG_1526.webp", 65, 44, 0],
 
-    ["bomba.jpg", 31, 69, 3],
+    ["bomba.webp", 31, 69, 3],
 
-    ["brain.png", 38, 8, 4]
+    ["brain.webp", 38, 8, 4]
 
 ];
 
